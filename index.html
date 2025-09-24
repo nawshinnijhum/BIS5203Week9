@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day/Night Image Switcher</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="pageTitle">Time of Day Image</h1>
+        
+        <div class="image-container">
+            <img id="timeImage" src="" alt="Time of day image" style="display: none;">
+        </div>
+        
+        <div class="controls">
+            <button onclick="showImage()">Show Image</button>
+            <button onclick="hideImage()">Hide Image</button>
+        </div>
+        
+        <div class="font-controls">
+            <button onclick="increaseFontSize()">Increase Font Size</button>
+            <button onclick="decreaseFontSize()">Decrease Font Size</button>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
